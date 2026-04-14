@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinasi - Mamuju Tourism</title>
+  
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+  <link rel="stylesheet" href="style.css">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+</head>
+<body>
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+      <nav class="navbar">
+  <div class="nav-top">
+    <div class="logo">Mamuju</div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      ☰
+    </div>
+  </div>
+
+  <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinasi.html">Destinasi</a></li>
+       <li><a href="aktivitas.html">Aktivitas</a></li>
+      <li><a href="budaya.html">Budaya</a></li>
+      <li><a href="plan.html">plan</a></li>
+      <li><a href="itinerary.html">itinerary</a></li>
+      <li><a href="akomodasi.html">Akomodasi</a></li>
+      <li><a href="sustainability.html">sustainability</a></li>|
+      <li><a href="support.html">support</a></li>
+      <li><a href="booking.html">booking</a></li>
+    </ul>
+  </nav>
+
+<h1>Destinasi Mamuju</h1>
+
+<!-- 🗺️ PETA -->
+<h2>Peta Wilayah</h2>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1020381.9239695556!2d118.59164989867736!3d-2.550198917610064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2d8d73d9fc68ade1%3A0x1c96835f41d7a64f!2sMamuju%20Regency%2C%20West%20Sulawesi!5e0!3m2!1sen!2sid!4v1775285019818!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+<!-- 🧭 KATEGORI -->
+<h2>Kategori Wilayah</h2>
+<div class="container">
+ 
+<div class="card">
+   <h3>🌴 Wilayah Pantai</h3>
+  <img src="https://destinasiwisata.com/wp-content/uploads/2025/09/DESTINASI-WISATA2-2.png" alt="Pantai Mamuju">
+  <p>Area dengan pemandangan laut, dan sunset indah.</p>
+</div>
+
+<div class="card">
+  <h3>🏛️ Wilayah Sejarah & Budaya</h3>
+   <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Rumah_Adat_Mamuju.jpg" alt="Rumah adat Mamuju">
+  <p>Tempat yang memiliki nilai sejarah dan budaya lokal Mamuju.</p>
+</div>
+
+<div class="card">
+  <h3>🌆 Wilayah Kota</h3>
+  <img src="https://img.inews.co.id/media/400/files/inews_new/2022/09/12/12_pantai_manakarra__2_.jpg" alt="Kota Mamuju">
+  <p>Pusat kota dengan fasilitas modern, kuliner, dan penginapan.</p>
+</div>
+</div> 
+
+
+<!-- ⚡ QUICK FACTS -->
+<h2>Quick Facts</h2>
+<ul>
+  <li>Bandara ke pusat kota: ±30 menit</li>
+  <li>Pusat kota ke pantai: ±15 menit</li>
+  <li>Antar wilayah: ±1–2 jam</li>
+</ul>
+
+
+<footer>
+   <footer class="footer2">
+
+  <h2>Mamuju Tourism</h2>
+  <p>Jelajahi keindahan alam dan budaya Sulawesi Barat</p>
+
+  <div class="footer-menu">
+    <a href="index.html">Home</a>
+    <a href="destinasi.html">Destinasi</a>
+    <a href="aktivitas.html">Aktivitas</a>
+    <a href="budaya.html">Budaya</a>
+    <a href="kuliner.html">Kuliner</a>
+    <a href="plan.html">Plan Trip</a>
+  </div>
+
+  <div class="footer-menu">
+    <a href="itinerary.html">Itinerary</a>
+    <a href="akomodasi.html">Akomodasi</a>
+      <a href="sustainability.html">sustainability</a>
+    <a href="support.html">support</a>
+    <a href="booking.html">Booking</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="https://www.instagram.com/exploremamuju/" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/" target="_blank">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+  </div>
+  <hr>
+  <p class="footer-copy">© 2026 Mamuju Tourism</p>
+
+</footer>
+
+<script>
+  var map = L.map('map').setView([-2.677, 118.886], 10);
+
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap'
+  }).addTo(map);
+
+  // Marker (titik lokasi)
+  L.marker([-2.677, 118.886]).addTo(map)
+    .bindPopup('Mamuju')
+    .openPopup();
+</script>
+</body>
+</html>

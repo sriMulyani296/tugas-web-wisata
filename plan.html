@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Plan Your Trip</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+      <nav class="navbar">
+  <div class="nav-top">
+    <div class="logo">Mamuju</div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      ☰
+    </div>
+  </div>
+
+  <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinasi.html">Destinasi</a></li>
+       <li><a href="aktivitas.html">Aktivitas</a></li>
+      <li><a href="budaya.html">Budaya</a></li>
+      <li><a href="plan.html">plan</a></li>
+      <li><a href="itinerary.html">itinerary</a></li>
+      <li><a href="akomodasi.html">Akomodasi</a></li>
+      <li><a href="sustainability.html">sustainability</a></li>|
+      <li><a href="support.html">support</a></li>
+      <li><a href="booking.html">booking</a></li>
+    </ul>
+  </nav>
+
+<section class="kuliner"> <!-- pakai class yg sama biar konsisten -->
+<br>
+  <h1> Perencana Perjalanan </h1>
+  <p class="intro">Informasi penting untuk perjalanan yang lebih nyaman.</p>
+
+  <div class="card-container">
+
+    <!-- VISA -->
+    <div class="card">
+      <div class="card-content">
+        <h2>Syarat Visa</h2>
+        <p>Pastikan Anda mengetahui aturan masuk ke Indonesia.</p>
+        <ul>
+          <li>Indonesia: Tidak perlu visa</li>
+          <li>ASEAN: Bebas visa (±30 hari)</li>
+          <li>Luar ASEAN: Visa on Arrival</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- TRANSPORT -->
+    <div class="card">
+      <div class="card-content">
+        <h2>Transportasi</h2>
+        <p>Pilihan transportasi selama di Mamuju:</p>
+        <ul>
+          <li>Sewa motor</li>
+          <li>Sewa mobil</li>
+          <li>Transportasi umum</li>
+          <li>Ojek online</li>
+        </ul>
+
+        <p class="lokasi">
+          📍 <a href="https://maps.google.com/?q=Bandara+Mamuju" target="_blank">
+            Bandara Mamuju
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <!-- KONEKTIVITAS -->
+    <div class="card">
+      <div class="card-content">
+        <h2> Mata Uang & Koneksi</h2>
+        <ul>
+          <li> Mata uang: Rupiah (IDR)</li>
+          <li> Wi-Fi tersedia di hotel & kafe</li>
+          <li> SIM card mudah didapat</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+  <!-- FOOTER -->
+  <footer class="footer2">
+
+  <h2>Mamuju Tourism</h2>
+  <p>Jelajahi keindahan alam dan budaya Sulawesi Barat</p>
+
+  <div class="footer-menu">
+    <a href="index.html">Home</a>
+    <a href="destinasi.html">Destinasi</a>
+    <a href="aktivitas.html">Aktivitas</a>
+    <a href="budaya.html">Budaya</a>
+    <a href="kuliner.html">Kuliner</a>
+    <a href="plan.html">Plan Trip</a>
+  </div>
+
+  <div class="footer-menu">
+    <a href="itinerary.html">Itinerary</a>
+    <a href="akomodasi.html">Akomodasi</a>
+      <a href="sustainability.html">sustainability</a>
+    <a href="support.html">support</a>
+    <a href="booking.html">Booking</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="https://www.instagram.com/exploremamuju/" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/" target="_blank">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+  </div>
+  <hr>
+  <p class="footer-copy">© 2026 Mamuju Tourism</p>
+
+</footer>
+</body>
+</html>

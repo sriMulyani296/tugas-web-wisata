@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Pemesanan - Mamuju</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+</head>
+<body>
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+      <nav class="navbar">
+  <div class="nav-top">
+    <div class="logo">Mamuju</div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      ☰
+    </div>
+  </div>
+
+  <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinasi.html">Destinasi</a></li>
+       <li><a href="aktivitas.html">Aktivitas</a></li>
+      <li><a href="budaya.html">Budaya</a></li>
+      <li><a href="plan.html">plan</a></li>
+      <li><a href="itinerary.html">itinerary</a></li>
+      <li><a href="akomodasi.html">Akomodasi</a></li>
+      <li><a href="sustainability.html">sustainability</a></li>|
+      <li><a href="support.html">support</a></li>
+      <li><a href="booking.html">booking</a></li>
+    </ul>
+  </nav>
+
+<!-- HEADER -->
+<section class="booking-header">
+  <h1>Form Pemesanan</h1>
+  <p>Isi data berikut untuk melakukan pemesanan</p>
+</section>
+
+<!-- FORM -->
+<section class="booking-form">
+
+  <form onsubmit="return showAlert()">
+
+    <label>Nama Lengkap</label>
+    <input type="text" required>
+
+    <label>Email</label>
+    <input type="email" required>
+
+    <label>Tanggal Check-in</label>
+    <input type="date" required>
+
+    <label>Tanggal Check-out</label>
+    <input type="date" required>
+
+    <label>Jumlah Tamu</label>
+    <input type="number" min="1" required>
+
+    <label>Pilih Akomodasi</label>
+    <select required>
+      <option value="">-- Pilih --</option>
+      <option>Hotel Maleo Mamuju</option>
+      <option>D'Maleo Hotel</option>
+      <option>Homestay Karampuang</option>
+    </select>
+
+    <label>Catatan Tambahan</label>
+    <textarea rows="3"></textarea>
+
+    <button type="submit">Pesan Sekarang</button>
+
+  </form>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <h3>Mamuju Tourism</h3>
+  <p>Terima kasih telah merencanakan perjalananmu</p>
+</footer>
+
+<script>
+function showAlert() {
+  alert("Pemesanan berhasil dikirim!");
+  return false;
+}
+</script>
+ <!-- FOOTER -->
+  <footer class="footer2">
+
+  <h2>Mamuju Tourism</h2>
+  <p>Jelajahi keindahan alam dan budaya Sulawesi Barat</p>
+
+  <div class="footer-menu">
+    <a href="index.html">Home</a>
+    <a href="destinasi.html">Destinasi</a>
+    <a href="aktivitas.html">Aktivitas</a>
+    <a href="budaya.html">Budaya</a>
+    <a href="kuliner.html">Kuliner</a>
+    <a href="plan.html">Plan Trip</a>
+  </div>
+
+  <div class="footer-menu">
+    <a href="itinerary.html">Itinerary</a>
+    <a href="akomodasi.html">Akomodasi</a>
+      <a href="sustainability.html">sustainability</a>
+    <a href="support.html">support</a>
+    <a href="booking.html">Booking</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="https://www.instagram.com/exploremamuju/" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/" target="_blank">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+  </div>
+  <hr>
+  <p class="footer-copy">© 2026 Mamuju Tourism</p>
+
+</footer>
+</body>
+</html>

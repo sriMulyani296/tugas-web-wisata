@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Mamuju Tourism</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+ <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+      <nav class="navbar">
+  <div class="nav-top">
+    <div class="logo">Mamuju</div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      ☰
+    </div>
+  </div>
+
+  <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinasi.html">Destinasi</a></li>
+       <li><a href="aktivitas.html">Aktivitas</a></li>
+      <li><a href="budaya.html">Budaya</a></li>
+      <li><a href="plan.html">plan</a></li>
+      <li><a href="itinerary.html">itinerary</a></li>
+      <li><a href="akomodasi.html">Akomodasi</a></li>
+      <li><a href="sustainability.html">sustainability</a></li>|
+      <li><a href="support.html">support</a></li>
+      <li><a href="booking.html">booking</a></li>
+    </ul>
+  </nav>
+
+ 
+[<section class="hero">
+  <iframe 
+    src="https://www.youtube.com/embed/dc2J4b3BNRY?autoplay=1&mute=1&loop=1&playlist=dc2J4b3BNRY&controls=0&modestbranding=1"
+    frameborder="0"
+    allow="autoplay; fullscreen"
+    id="bg-video"> 
+  </iframe>
+
+  <div class="hero-content">
+    <h1>Explore Mamuju</h1>
+    <p>Surga tersembunyi di Sulawesi Barat</p>
+  
+      <div class="search-box">
+        <input type="text" placeholder="Cari wisata...">
+        <button>Cari</button>
+      </div>
+      </div>
+</section>
+
+ 
+<section class="section">
+  <h2 class="judul">Destinasi Favorit Mamuju!</h2>
+
+  <div class="cards">
+
+
+      <div class="card-overlay" onclick="openModal(
+  'Pantai Manakarra',
+  'Pantai ini adalah ikon kota Mamuju dengan pemandangan laut yang indah dan cocok untuk santai.',
+  'https://www.google.com/maps?q=Pantai+Manakarra&output=embed'
+)">
+  
+      <img src="https://beautyofindonesia.com/asset-user/uploads/foto_wisata/PANTAI-MANAKARRA-KABUPATEN-MAMUJU.jpg">
+      <div class="overlay">
+        <h3>Pantai Manakarra</h3>
+      </div>
+    </div>
+
+      <div class="card-overlay" onclick="openModal(
+  'Pulau Karampuang',
+  'Pulau Karampuang merupakan destinasi wisata bahari yang terkenal di Mamuju. Airnya jernih, pasir putih, dan cocok untuk snorkeling serta menikmati keindahan alam.',
+  'https://www.google.com/maps?q=Pulau+Karampuang&output=embed'
+)">
+  
+      <img src="https://pariwisataindonesia.id/wp-content/uploads/2022/12/Pariwisata-Indonesia-Pulau-Karampuang-1.jpg">
+      <div class="overlay">
+        <h3>Pulau Karampuang</h3>
+      </div>
+    </div>
+
+<div class="card-overlay" onclick="openModal(
+  'Air Terjun Tamasapi',
+  'Air Terjun Tamasapi adalah salah satu destinasi alam di Mamuju yang menawarkan suasana sejuk dengan air yang jernih. Lokasinya tidak terlalu jauh dari pusat kota sehingga mudah dijangkau.',
+  'https://www.google.com/maps?q=Air+Terjun+Tamasapi+Mamuju&output=embed'
+)">
+      <img src="https://turisian.com/wp-content/uploads/2022/07/Air-terjun-Tamasapi.jpg">
+      <div class="overlay">
+        <h3>Air Terjun Tamasapi</h3>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="judul">Upcoming Events</h2>
+
+  <div class="event-container">
+
+    <div class="event-card">
+      <img src="https://bukapesan.com/wp-content/uploads/2025/07/IMG-20250711-WA0132.jpg">
+      <div class="event-content">
+        <h3>Festival Sandeq</h3>
+        <p>📅 Agustus</p>
+        <span>Lomba perahu tradisional khas Mandar.</span>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <img src="https://journeyofindonesia.com/wp-content/uploads/2022/07/Penampilan-tari-adat-sayo-pada-gelaran-Manakarra-Fair-2022-di-Mamuju-Sulbar-14-Juli-2022-1024x683.jpg">
+      <div class="event-content">
+        <h3>Manakarra fair</h3>
+        <p>📅juli</p>
+        <span>festival budaya di Anjungan Pantai Manakarra.</span>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <img src="https://i0.wp.com/www.tayang9.com/wp-content/uploads/2025/10/AST_1273-1-scaled.jpg?zoom=2&resize=780%2C470&ssl=1">
+      <div class="event-content">
+        <h3>Mandar culture festival</h3>
+        <p>📅 19-23 mei</p>
+        <span>Festival kekayaan adat,seni, bahasa,dan maritim.</span>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <img src="https://dinastransnaker.mamujukab.go.id/assets/uploads/news/1752475296_9412ed360cdaeae6f087.jpg">
+      <div class="event-content">
+        <h3>HUT Mamuju</h3>
+        <p>📅 14 Juli</p>
+        <span>Perayaan meriah dengan berbagai acara.</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="judul">#ExploreMamuju</h2>
+  <p>Lihat pengalaman wisatawan di Mamuju</p>
+
+  <div class="ig-container">
+
+    <div class="ig-card">
+      <img src="https://img.antarafoto.com/cache/839x1200/2017/07/23/air-terjun-tamasapi-mamuju-f9si-dom.webp">
+    </div>
+
+    <div class="ig-card">
+      <img src="https://phinemo.com/wp-content/uploads/2018/01/25008404_552521251752163_4234609605193236480_n.jpg">
+    </div>
+
+    <div class="ig-card">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivTb-lw6Lt3B4EIWHrx7yHXrTQp9QWf60S5sPsnaNFMrIYNDEh__Fn8-m8Dhz9YVjWeHwlpFxjdvf9rWKRKCUXKXT_U8aEWs5yMCe_D8AvdWAyi-TMVaTjICJ3b9DMksF_GvY-ejGjIxs/s640/manakarra.jpg">
+    </div>
+
+    <div class="ig-card">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgChYe8BkLl01_GTKVN51Xmla9HAe1kVw5idMwZqQT0xcnFesWlBrJso4-NBXEJKSJnME2LQbnKRcU9wql5M1Z9Qw0tcAbD5YBzRX_BrJRQVWIRsONu-YMqUgJdJKRBipbE7_NHOTnvloM/s1600/lomang+lombang.jpg">
+    </div>
+
+    <div class="ig-card">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhk8SkIqo8Y4pM2wSgaArDHikULeVl6CZAWEG_e02_789zsKHjRLRosxLaZtoTxDbqIH_F6UQlN6qYCBWdPMcwzmVlo_7Olsl0S9dm3_3iyVtXZ914Pb1QuzlAMLZBNhd78TWD7YFSiGPQ/s1600/karossa.jpg">
+    </div>
+
+    <div class="ig-card">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidpyAB_qp6N_KlEHWN8tVTLIet-l9jinyBPhC9WBml89ntnaoPHtmdUvFGwpj8wG1NFnUyYKwaZyFeEcXbh9YZsvhvGbwWYHwmMFgBQS6b3hfW8y5IOycQg_VnYmMJ0-rq_sxkccJtivA/s1600/bebabga.jpg">
+    </div>
+
+  </div>
+</section>
+
+<section class="subscribe2">
+  <h2>Yuk Jelajahi Mamuju ✨</h2>
+  <p>Dapatkan rekomendasi wisata terbaik langsung ke email kamu</p>
+
+  <div class="subscribe-form">
+    <input type="email" placeholder="Email kamu...">
+    <button>Kirim</button>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="footer2">
+
+  <h2>Mamuju Tourism</h2>
+  <p>Jelajahi keindahan alam dan budaya Sulawesi Barat</p>
+
+  <div class="footer-menu">
+    <a href="index.html">Home</a>
+    <a href="destinasi.html">Destinasi</a>
+    <a href="aktivitas.html">Aktivitas</a>
+    <a href="budaya.html">Budaya</a>
+    <a href="kuliner.html">Kuliner</a>
+    <a href="plan.html">Plan Trip</a>
+  </div>
+
+  <div class="footer-menu">
+    <a href="itinerary.html">Itinerary</a>
+    <a href="akomodasi.html">Akomodasi</a>
+    <a href="sustainability.html">sustainability</a>
+    <a href="support.html">support</a>
+    <a href="booking.html">Booking</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="https://www.instagram.com/infomamuju_?igsh=aWo0cmJoYmMzZXY0" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/" target="_blank">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+  </div>
+  <hr>
+  <p class="footer-copy">© 2026 Mamuju Tourism</p>
+  
+  <!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <span onclick="document.getElementById('modal').style.display='none'">❌</span>
+
+    <h2 id="modal-title"></h2>
+    <p id="modal-desc"></p>
+
+    <iframe id="modal-map"
+      width="100%"
+      height="200"
+      style="border:0;"
+      loading="lazy">
+    </iframe>
+  </div>
+</div>
+
+<script>
+function openModal(title, desc, map) {
+  document.getElementById("modal").style.display = "block";
+  document.getElementById("modal-title").innerText = title;
+  document.getElementById("modal-desc").innerText = desc;
+  document.getElementById("modal-map").src = map;
+}
+
+function closeModal() {
+  document.getElementById("modal").style.display = "none";
+}
+</script>
+</footer>
+</body>
+</html> 

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Support - Mamuju Tourism</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+</head>
+<body>
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+      <nav class="navbar">
+  <div class="nav-top">
+    <div class="logo">Mamuju</div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      ☰
+    </div>
+  </div>
+
+  <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinasi.html">Destinasi</a></li>
+       <li><a href="aktivitas.html">Aktivitas</a></li>
+      <li><a href="budaya.html">Budaya</a></li>
+      <li><a href="plan.html">plan</a></li>
+      <li><a href="itinerary.html">itinerary</a></li>
+      <li><a href="akomodasi.html">Akomodasi</a></li>
+      <li><a href="sustainability.html">sustainability</a></li>|
+      <li><a href="support.html">support</a></li>
+      <li><a href="booking.html">booking</a></li>
+    </ul>
+  </nav>
+
+
+
+<!-- HEADER -->
+<section class="support-header">
+  <h1>Pusat Bantuan</h1>
+  <p>Kami siap membantu perjalananmu di Mamuju</p>
+</section>
+
+<!-- EMERGENCY -->
+<section class="support-section">
+  <h2>Emergency Numbers</h2>
+
+  <div class="support-grid">
+    <div class="support-card">
+      <h3>Polisi</h3>
+      <p>110</p>
+    </div>
+
+    <div class="support-card">
+      <h3>Ambulans</h3>
+      <p>118 / 119</p>
+    </div>
+
+    <div class="support-card">
+      <h3>Pemadam Kebakaran</h3>
+      <p>113</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="support-section">
+  <h2>FAQ</h2>
+
+  <div class="faq">
+
+    <div class="faq-item">
+      <h4>Apakah Mamuju aman untuk wisatawan?</h4>
+      <p>Ya, Mamuju cukup aman. Tetap jaga barang pribadi dan ikuti aturan lokal.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>Apakah air keran bisa diminum?</h4>
+      <p>Disarankan menggunakan air mineral kemasan.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>Kapan waktu terbaik berkunjung?</h4>
+      <p>Musim kemarau adalah waktu terbaik untuk menikmati wisata alam.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CHATBOT -->
+<section class="support-section">
+  <h2>Live Help</h2>
+
+  <div class="chatbox">
+    <div class="chat-messages" id="chatMessages">
+      <p><strong>Bot:</strong> Halo! Ada yang bisa saya bantu?</p>
+    </div>
+
+    <input type="text" id="userInput" placeholder="Tulis pertanyaan...">
+    <button onclick="sendMessage()">Kirim</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <h3>Mamuju Tourism</h3>
+  <p>Stay safe, enjoy your journey</p>
+</footer>
+
+<!-- SCRIPT -->
+<script>
+function sendMessage() {
+  let input = document.getElementById("userInput").value;
+  let chat = document.getElementById("chatMessages");
+
+  if(input.trim() === "") return;
+
+  chat.innerHTML += "<p><strong>Kamu:</strong> " + input + "</p>";
+
+  let reply = "Maaf, saya belum mengerti. Silakan hubungi layanan resmi.";
+
+  if(input.toLowerCase().includes("aman")) {
+    reply = "Mamuju cukup aman untuk wisatawan.";
+  } else if(input.toLowerCase().includes("hotel")) {
+    reply = "Kamu bisa cek halaman Akomodasi untuk pilihan hotel.";
+  } else if(input.toLowerCase().includes("pantai")) {
+    reply = "Pantai Manakarra adalah salah satu yang populer.";
+  }
+
+  chat.innerHTML += "<p><strong>Bot:</strong> " + reply + "</p>";
+
+  document.getElementById("userInput").value = "";
+}
+</script>
+ <!-- FOOTER -->
+  <footer class="footer2">
+
+  <h2>Mamuju Tourism</h2>
+  <p>Jelajahi keindahan alam dan budaya Sulawesi Barat</p>
+
+  <div class="footer-menu">
+    <a href="index.html">Home</a>
+    <a href="destinasi.html">Destinasi</a>
+    <a href="aktivitas.html">Aktivitas</a>
+    <a href="budaya.html">Budaya</a>
+    <a href="kuliner.html">Kuliner</a>
+    <a href="plan.html">Plan Trip</a>
+  </div>
+
+  <div class="footer-menu">
+    <a href="itinerary.html">Itinerary</a>
+    <a href="akomodasi.html">Akomodasi</a>
+      <a href="sustainability.html">sustainability</a>
+    <a href="support.html">support</a>
+    <a href="booking.html">Booking</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="https://www.instagram.com/exploremamuju/" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/" target="_blank">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+  </div>
+  <hr>
+  <p class="footer-copy">© 2026 Mamuju Tourism</p>
+
+</footer>
+</body>
+</html>

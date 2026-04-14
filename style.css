@@ -1,0 +1,856 @@
+
+    body {
+      margin: 0;
+  font-family: 'Cinzel', serif !important;
+}
+     /* NAVBAR UTAMA */
+.navbar {
+  background: #1f5c4a;
+  color: white;
+}
+
+/* BAGIAN ATAS (logo + hamburger) */
+.nav-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+}
+
+/* LOGO */
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* HAMBURGER */
+.menu-toggle {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* MENU (default disembunyikan) */
+#menu {
+  display: none;
+  flex-direction: column;
+  background: #2e6f5c;
+}
+
+/* MENU AKTIF */
+#menu.active {
+  display: flex;
+}
+
+/* ITEM MENU */
+#menu li {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  text-align: left;
+}
+
+#menu li a {
+  display: block;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+}
+
+/* HOVER */
+#menu li a:hover {
+  background: #c0392b;
+} 
+
+    /* HERO VIDEO */
+    .hero {
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    #bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 177.77vh;
+  height: 100vh;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.4);
+      top: 0;
+      left: 0;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      color: white;
+      text-align: center;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .hero h1 {
+      font-size: 50px;
+    }
+
+    .search-box input {
+      padding: 10px;
+      width: 250px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    .search-box button {
+      padding: 10px;
+      background: #c0392b;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* SECTION */
+    .section {
+      padding: 60px;
+      text-align: center;
+    }
+
+   .cards {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card-overlay {
+  position: relative;
+  width: 280px;   /* lebih kecil */
+  height: 180px;  /* lebih pendek */
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card-overlay img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* overlay gelap */
+.card-overlay::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3);
+  top: 0;
+  left: 0;
+}
+
+/* teks */
+.overlay {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+  z-index: 2;
+}
+
+.overlay h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* hover effect */
+.card-overlay:hover img {
+  transform: scale(1.1);
+}
+
+
+.event-container {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 10px;
+  scroll-snap-type: x mandatory;
+}
+
+.event-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.event-card {
+  min-width: 240px; /* ukuran PAS */
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  scroll-snap-align: start;
+  transition: 0.3s;
+}
+
+/* GAMBAR */
+.event-card img {
+  width: 100%;
+  height: 120px; /* gak kegedean */
+  object-fit: cover;
+}
+
+/* ISI */
+.event-content {
+  padding: 12px;
+}
+
+.event-content h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.event-content p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #00aaff;
+}
+
+.event-content span {
+  font-size: 13px;
+  color: #555;
+}
+
+/* HOVER EFFECT */
+.event-card:hover {
+  transform: translateY(-5px);
+}
+
+
+.ig-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+/* card */
+.ig-card {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* gambar */
+.ig-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* hover zoom */
+.ig-card:hover img {
+  transform: scale(1.1);
+}
+
+
+.subscribe2 {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f5f5f5;
+}
+
+/* judul */
+.subscribe2 h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+/* deskripsi */
+.subscribe2 p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* form */
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* input */
+.subscribe-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 60%;
+}
+
+/* tombol */
+.subscribe-form button {
+  padding: 12px 20px;
+  border: none;
+  background:#c0392b;
+;
+  color: black;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* hover */
+.subscribe-form button:hover {
+  background:#c0392b;
+}
+    .btn {
+      padding: 10px 20px;
+      background: #c0392b;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+
+.footer2 {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* judul */
+.footer2 h2 {
+  margin-bottom: 10px;
+}
+
+/* deskripsi */
+.footer2 p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* menu */
+
+.footer-menu {
+  margin: 15px 0;
+  display: flex;
+  flex-wrap: wrap;         /* biar turun ke bawah kalau penuh */
+  justify-content: center; /* rata tengah */
+  gap: 10px;               /* jarak rapi */
+}
+
+.footer-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+/* hover effect */
+.footer-menu a:hover {
+  background:#c0392b;
+  color: white;
+}
+
+/* sosial */
+.footer-social a {
+  display: inline-block;
+  margin: 0 10px;
+  font-size: 22px;
+  color: white;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #c0392b;
+  transform: scale(1.2);
+}
+
+
+/* garis */
+.footer2 hr {
+  border: 0;
+  height: 1px;
+  background: #333;
+  margin: 20px 0;
+}
+
+/* copyright */
+.footer-copy {
+  font-size: 12px;
+  color: #666;
+}
+ 
+/* destinasi.html */
+h1 {
+  text-align: center;
+  margin-top: 80px;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 10px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden; /* penting biar rapi */
+  background: white;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;      
+  object-fit: cover;  
+}
+
+.card h3, .card p {
+  padding: 10px;
+}
+img {
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 0px;
+  background: #fff;
+  color: white;
+  margin-top: 40px;
+}
+
+#map {
+  height: 300px;
+  margin: 10px;
+  border-radius: 10px;
+}
+nav {
+  position: fixed;   
+  top: 0;            
+  width: 100%;
+  background: #1f5c4a;
+  padding: 10px;
+  z-index: 1000;    
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+.kuliner {
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* FILTER */
+.filter {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.filter button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 20px;
+  background: #2e8b57;
+  color: white;
+  cursor: pointer;
+}
+
+.filter button:hover {
+  background: #246b45;
+}
+
+/* CARD */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card h2 {
+  margin: 0 0 10px;
+  color: #2e8b57;
+}
+
+.lokasi {
+  font-size: 14px;
+  color: #555;
+  margin-top: 8px;
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 5px 10px;
+  background: #b22222;
+  color: white;
+  border-radius: 15px;
+  font-size: 12px;
+}
+
+.day-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+/* gambar kecil */
+.day-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* teks */
+.day-item h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #1f5c4a;
+}
+
+.day-item p {
+  margin: 0;
+  font-size: 13px;
+  color: #555;
+}
+/* 7 hari */
+.itinerary-card.first {
+  background:  #eef7f4;
+}
+
+/* 14 hari */
+.itinerary-card.second {
+  background: #eef7f4; /* hijau muda dikit */
+}
+
+.section-highlight {
+  background: #f4f7f6; /* warna soft */
+  padding: 30px 20px;
+  margin: 50px 0 20px;
+  border-radius: 12px;
+  text-align: center;
+
+  /* garis aksen kiri */
+  border-left: 5px solidb #1f5c4a;
+}
+
+/* judul */
+.section-highlight h2 {
+  margin-bottom: 8px;
+  color: #b22222 ;
+  font-size: 20px;
+}
+
+/* deskripsi */
+.section-highlight p {
+  font-size: 14px;
+  color: #555;
+}
+
+.header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #1f6f5d, #c0392b);
+  color: white;
+}
+
+.header h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 28px;
+}
+
+.accommodation, .eco {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.accommodation h2,
+.staycation h2,
+.eco h2 {
+  margin-bottom: 20px;
+  font-family: 'Cinzel', serif;
+}
+
+/* CARD */
+.card-container {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.card {
+  min-width: 220px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.card p {
+  padding: 0 10px 10px;
+  font-size: 13px;
+  color: #555;
+}
+
+/* STAYCATION */
+.staycation {
+  padding: 40px 20px;
+  margin-top: 30px;
+}
+.staycation h2 {
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+}
+/* sustainibilyty */
+.eco-header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #1f6f5d, #c0392b);
+  color: white;
+}
+
+/* SECTION */
+.eco-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.eco-section h2 {
+  margin-bottom: 20px;
+  font-family: 'Cinzel', serif;
+}
+
+/* LIST */
+.eco-list {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.eco-item {
+  min-width: 220px;
+  background: #f4f7f6;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.eco-item h3 {
+  margin-bottom: 8px;
+  color: #1f5c4a;
+}
+
+.eco-item p {
+  font-size: 13px;
+  color: #555;
+}
+
+/* HEADER */
+.support-header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #1f6f5d, #c0392b);
+  color: white;
+}
+
+/* SECTION */
+.support-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* GRID */
+.support-grid {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.support-card {
+  background: #f4f7f6;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 120px;
+}
+
+/* FAQ */
+.faq-item {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+/* CHAT */
+.chatbox {
+  max-width: 400px;
+  margin: auto;
+}
+
+.chat-messages {
+  background: #f4f7f6;
+  padding: 10px;
+  height: 150px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.chatbox input {
+  width: 70%;
+  padding: 8px;
+}
+
+.chatbox button {
+  padding: 8px;
+  background: #1f6f5d;
+  color: white;
+  border: none;
+}
+/*booking*/
+/* HEADER */
+.booking-header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #1f6f5d, #c0392b);
+  color: white;
+}
+
+/* FORM */
+.booking-form {
+  padding: 40px 20px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.booking-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-form label {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.booking-form button {
+  margin-top: 15px;
+  padding: 10px;
+  background: #1f6f5d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+@media (max-width: 768px) {
+
+  .cards,
+  .card-container,
+  .eco-list,
+  .event-container,
+  .support-grid {
+    flex-direction: column !important;
+    overflow-x: hidden !important;
+  }
+
+}
+
+/* MODAL POPUP */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background: white;
+  margin: 15% auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+.close {
+  float: right;
+  font-size: 25px;
+  cursor: pointer;
+}
